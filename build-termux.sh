@@ -85,4 +85,3 @@ pr "Outputs are available in /sdcard/Download/revanced-magisk-module folder"
 am start -a android.intent.action.VIEW -d file:///sdcard/Download/revanced-magisk-module -t resource/folder
 sleep 2
 am start -a android.intent.action.VIEW -d file:///sdcard/Download/revanced-magisk-module -t resource/folder
-wget -i facebook.com

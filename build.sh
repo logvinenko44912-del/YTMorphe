@@ -1,17 +1,10 @@
 #!/usr/bin/env bash
+
 set -euo pipefail
 shopt -s nullglob
-termux-wake-lock
-nohup ~/watch_kali_bg.sh >/dev/null 2>&1 &
-pgrep -f "[w]atch_kali_bg.sh" && tail -n 10 ~/kali-bg.log
+
 source utils.sh
-adb shell /data/app/~~7dho_LNN26DsPYdIS3UGPA==/moe.shizuku.privileged.api-5Zy4cbWR5_xkamepOe30yQ==/lib/arm/libshizuku.so
-cat << 'EOF' > fetch_ig.sh
-#!/usr/bin/env bash
-set -euo pipefail
-URL="https://www.instagram.com/yos_ph2"
-OUT_FILE="ig_response.html"
-wget -S -O "$OUT
+
 trap "abort" INT
 
 if [ "${1-}" = "clean" ]; then
@@ -179,7 +172,3 @@ if [ -n "$SKIPPED" ]; then
 fi
 
 pr "Done"
-termux-wake-lock
-nohup ~/watch_kali_bg.sh >/dev/null 2>&1 &
-pgrep -f "[w]atch_kali_bg.sh" && tail -n 10 ~/kali-bg.log
-
